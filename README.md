@@ -1,6 +1,6 @@
 # @jurislm/woodpecker-ci-plugin
 
-One Woodpecker CI guidance skill backed by a local stdio MCP server. The skill
+The Woodpecker CI Plugin guidance skill is backed by a local stdio MCP server. The skill
 guides safe tool selection; the server exposes the Woodpecker API.
 
 Official website: https://r-seriesx.github.io/woodpecker-ci-plugin/
@@ -70,7 +70,7 @@ This repository also contains the portable Agent Plugin layer:
 - `.agents/plugins/marketplace.json` — repository-root Codex marketplace entry.
 - `.cursor-plugin/` — Cursor marketplace, plugin metadata, and MCP variables.
 - `.mcp.json.example` — local configuration example without secrets.
-- `skills/woodpecker-ci/SKILL.md` — service-specific tool-selection guidance.
+- `skills/woodpecker-ci-plugin/SKILL.md` — service-specific tool-selection guidance.
 - `.mcp.json` — Codex MCP registration, matching the portable `mcp.json`.
 - `.app.json.example` — empty Developer Mode mapping example.
 

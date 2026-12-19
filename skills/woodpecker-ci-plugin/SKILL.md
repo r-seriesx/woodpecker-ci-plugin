@@ -1,9 +1,9 @@
 ---
-name: woodpecker-ci
+name: woodpecker-ci-plugin
 description: Use when the user asks to inspect, diagnose, trigger, approve, cancel, restart, or manage Woodpecker CI resources.
 ---
 
-# Woodpecker CI
+# Woodpecker CI Plugin
 
 Use the Woodpecker MCP tools for live CI state and actions.
 

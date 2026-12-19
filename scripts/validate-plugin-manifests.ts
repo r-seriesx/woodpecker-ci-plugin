@@ -86,8 +86,8 @@ export async function validatePluginManifests(): Promise<void> {
     throw new Error(".mcp.json.example contains a credential-looking value");
   }
 
-  const skill = await readFile("skills/woodpecker-ci/SKILL.md", "utf8");
-  if (!/^---\nname: woodpecker-ci\n/mu.test(skill)) throw new Error("Woodpecker skill frontmatter is missing");
+  const skill = await readFile("skills/woodpecker-ci-plugin/SKILL.md", "utf8");
+  if (!/^---\nname: woodpecker-ci-plugin\n/u.test(skill)) throw new Error("Woodpecker skill frontmatter is missing");
 }
 
 if (import.meta.main) {

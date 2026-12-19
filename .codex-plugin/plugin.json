@@ -11,7 +11,7 @@
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "Woodpecker CI",
+    "displayName": "Woodpecker CI Plugin",
     "shortDescription": "Manage Woodpecker CI through agent tools.",
     "longDescription": "Inspect and control Woodpecker CI repositories, pipelines, logs, agents, secrets, and system state.",
     "developerName": "JurisLM",

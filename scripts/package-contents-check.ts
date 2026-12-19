@@ -21,7 +21,7 @@ for (const path of [
   ".mcp.json.example",
   ".app.json.example",
   ".codex-plugin/plugin.json",
-  "skills/woodpecker-ci/SKILL.md",
+  "skills/woodpecker-ci-plugin/SKILL.md",
   "api/manifest.json",
   "openapi/woodpecker-dev.yaml",
   "contracts/woodpecker-mcp-v1.json",
