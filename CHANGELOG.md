@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.1.8](https://github.com/r-seriesx/woodpecker-ci-plugin/compare/v2.1.7...v2.1.8) (2026-12-19)
+
+
+### Bug Fixes
+
+* rename Woodpecker CI Plugin skill ([3bd42d9](https://github.com/r-seriesx/woodpecker-ci-plugin/commit/3bd42d989cea79d004c7848f4f20f1ff26eab8c7))
+
 ## [2.1.7](https://github.com/r-seriesx/woodpecker-ci-plugin/compare/v2.1.6...v2.1.7) (2026-11-21)
 
 
