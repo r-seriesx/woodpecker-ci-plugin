@@ -2,8 +2,8 @@
 
 ## Project Scope
 
-- This repository contains one Woodpecker CI guidance skill at
-  `skills/woodpecker-ci/SKILL.md` and a local stdio MCP server. It does not
+- This repository contains one Woodpecker CI Plugin guidance skill at
+  `skills/woodpecker-ci-plugin/SKILL.md` and a local stdio MCP server. It does not
   provide a hosted `/mcp` endpoint or OAuth flow.
 - For live Woodpecker resources or CI status, follow the canonical skill. Prefer
   the Woodpecker API for CI state and resolve names and IDs with read calls

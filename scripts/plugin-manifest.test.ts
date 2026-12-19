@@ -26,6 +26,17 @@ describe("portable Woodpecker Plugin package", () => {
     await expect(validatePluginManifests()).resolves.toBeUndefined();
   });
 
+  test("displays Woodpecker CI Plugin without changing host plugin identities", async () => {
+    const portable = await readJson("plugin.json");
+    const codex = await readJson(".codex-plugin/plugin.json");
+    const cursor = await readJson(".cursor-plugin/plugin.json");
+
+    expect(portable.extensions["com.openai"].interface.displayName).toBe("Woodpecker CI Plugin");
+    expect(codex.interface.displayName).toBe("Woodpecker CI Plugin");
+    expect(cursor.displayName).toBe("Woodpecker CI Plugin");
+    expect([portable.name, codex.name, cursor.name]).toEqual(["woodpecker-ci", "woodpecker-ci", "woodpecker-ci"]);
+  });
+
   test("declares a PNG composer icon and logo in both manifests", async () => {
     const plugin = await readJson("plugin.json");
     const fallback = await readJson(".codex-plugin/plugin.json");
